@@ -1,0 +1,34 @@
+---
+title: "Site Sources"
+format: html
+---
+
+Description
+
+
+
+## Quarto, HTML, CSS Resources
+<ul>
+<li>
+<a href="https://quarto.org/docs/websites/" title="Go to Quarto Website Documentation" class="link">Quarto Website Documentation</a>
+</li>
+<li>
+<a href="https://www.w3schools.com/html/default.asp" title="Go to W3 Schools HTML Tutorials" class="link">W3 Schools HTML Tutorials</a>  
+</li>
+<li>
+<a href="https://wpdean.com/css-carousels/" title="Go to WPDean" class="link">WPDean</a> 
+</li>
+</ul>
+
+
+## Assets
+<ul>
+<li> 
+Linkedin Icon:
+<a href="https://www.flaticon.com/free-icons/linkedin" title="Go to Flaticon" class="link">@riajulislam on Flaticon</a>
+</li>
+<li>
+Hero Background Image:
+<a href="https://www.pexels.com/photo/red-and-brown-blurry-wallpaper-14734199/" title="Go to Pexels" class="link">@Allec Gomes Pexels</a>  
+</li>
+</ul>
