@@ -111,10 +111,8 @@ footer {
   position: relative;
   width: 80vw;
   box-sizing: border-box;
-
   padding: 36px;
   border-radius: 24px;
-
   background-color: #ffffff !important;
   color: #000000;
 }
@@ -138,7 +136,6 @@ footer {
 .cr-quote__slide {
   flex: 0 0 100%;
   scroll-snap-align: start;
-  scroll-snap-stop: always;
 }
 .cr-quote__text {
   margin: 0;
