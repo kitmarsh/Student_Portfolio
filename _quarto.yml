@@ -1,0 +1,27 @@
+project:
+  type: website
+
+website:
+  navbar:
+    background: white
+    foreground: black
+    logo: "images/K.png"
+    toggle-position: right
+    right:
+      - href: index.qmd
+        text: Home
+      - aboutme.qmd
+      - portfolio.qmd
+      - sources.qmd
+
+  search:
+    location: navbar
+    type: overlay
+    keyboard-shortcut: ["?", "H"]
+
+format:
+  html:
+    theme: default
+    css:
+      - styles.css
+    toc: false
