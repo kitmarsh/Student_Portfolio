@@ -1,0 +1,97 @@
+---
+format:
+  html:
+    sidebar: false
+    anchor-sections: false
+    css: [theme.css, styles.css]
+---
+<!-- Carousel -->
+<div class="hero-background">
+
+<section class="cr-quote" aria-labelledby="cr-quote-title">
+  <h3 class="cr-quote__title" id="cr-quote-title">Preview Portfolio Projects</h3>
+  
+<ul class="cr-quote__track" role="list">
+  
+<li class="cr-quote__slide">
+<blockquote class="cr-quote__text"><p>Insert project description.</p></blockquote>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">AK</span><span><strong>Class Name</strong> Assignment Description</span></p>
+</li>
+    
+<li class="cr-quote__slide">
+<blockquote class="cr-quote__text"><p>Insert project description2.</p></blockquote>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">AK</span><span><strong>Class Name2</strong> Assignment Description2</span></p>
+</li>
+    
+<li class="cr-quote__slide">
+<blockquote class="cr-quote__text"><p>Insert project description3.</p></blockquote>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">AK</span><span><strong>Class Name3</strong> Assignment Description3</span></p>
+</li>
+    
+<li class="cr-quote__slide">
+<blockquote class="cr-quote__text"><p>Insert project description4.</p></blockquote>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">AK</span><span><strong>Class Name4</strong> Assignment Description4</span></p>
+</li>
+    
+<li class="cr-quote__slide">
+<blockquote class="cr-quote__text"><p>Insert project description5.</p></blockquote>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">AK</span><span><strong>Class Name5</strong> Assignment Description5</span></p>
+</li>
+</ul>
+  
+<div class="cr-quote__bar">
+<p class="cr-quote__count" aria-live="polite">Review 1 of 5</p>
+<div class="cr-quote__nav">
+<button class="cr-quote__btn" type="button" data-dir="-1" aria-label="Previous review"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="cr-quote__btn" type="button" data-dir="1" aria-label="Next review"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+</div>
+</section>
+<script>
+document.querySelectorAll('.cr-quote').forEach(function (root) {
+  var track = root.querySelector('.cr-quote__track');
+  var slides = Array.prototype.slice.call(track.children);
+  var buttons = root.querySelectorAll('.cr-quote__btn');
+  var count = root.querySelector('.cr-quote__count');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function update() {
+    var max = track.scrollWidth - track.clientWidth;
+    buttons[0].setAttribute('aria-disabled', String(track.scrollLeft < 2));
+    buttons[1].setAttribute('aria-disabled', String(track.scrollLeft > max - 2));
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      track.scrollBy({ left: Number(button.dataset.dir) * track.clientWidth, behavior: calm ? 'auto' : 'smooth' });
+    });
+  });
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        count.textContent = 'Review ' + (slides.indexOf(entry.target) + 1) + ' of ' + slides.length;
+      }
+    });
+  }, { root: track, threshold: 0.6 });
+  slides.forEach(function (slide) {
+    observer.observe(slide);
+  });
+  track.addEventListener('scroll', update, { passive: true });
+  update();
+});
+</script>
+</div>
+
+<!-- Headshot and Personal Overview -->
+<img src="images/headshot.PNG" alt="Blonde woman in blazer" class="image-left">
+<h1> Kitty Marsh </h1>
+<h2> Personal Overview </h2>
+<p>
+blahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahbl
+</p>
+
+<!-- Footer -->
+<footer>
+<a href="https://www.linkedin.com/in/caitlin-sk-marsh/">
+<img src="images/linkedin.png" alt="Kitty Marsh's Linkedin" class="socials">
+</a>
+</footer>
