@@ -1,6 +1,56 @@
 ---
-title: "Student Portfolio"
+title: "Projects and Experiences"
 format: html
 ---
+<hr>
 
-blahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblahblah
+<h2> Office of Sustainability Intiatives: A Day in the Life Game </h2>
+<h3> CISC 480: Computer Science Capstone </h3>
+<p class="keywords"> Keywords: SOAR, Sustainability, Game, Student-Oriented </p>
+<iframe src="https://elijahparkos.github.io/CISC480-Day-in-the-Life/" class="frame"></iframe>
+<h3> Description </h3>
+<p class="paragraph"> Using the SOAR Framework: The Office of Sustainability Initiatives at the University of St. Thomas requested that our class make interactive content to aid in sustainability education for the UST community. The other students in my group and I wanted to contribute through making a "Choose-Your-Own-Adventure" style game where students could pretend to go through a particular day (Move-In, Move-Out, Sunday Reset, or Event Hosting days), and we decided that JavaScript/HTML/CSS would be the best tools to accomplish this. Unfortunately, many of us had limited--if any--experience with these languages, and I was one of those people. When it came my time to program certain features, I looked to documentation, tutorials, and reached out to my team members for guidance. This helped me gain more comfort with the code and achieve the product the group envisioned. We ended up with a game that was appraised by our peers and the Office of Sustainability, alike, with a smooth design and feel! I designed the visuals of the game, implemented a some of the visual features, implemented the .json foundation, and wrote storylines.</p>
+
+<br>
+
+<h2> Examining Predictors of Life Expectancy, Measles and Rubella Prevalence Globally </h2>
+<h3> DASC 360: Multivariate Data Analysis </h3>
+<p class="keywords"> Keywords: ACM Interview Framework, Public Health, Global Health, Multivariate Statistics </p>
+<iframe src="/projects/SEM-1.html" class="frame"></iframe>
+<h3> Description </h3>
+<p class="paragraph"> ACM Interview Framework: The final project for DASC 360 was a semester-long development with various checkpoints along the way, where we were initially prompted to find a group with a similar thematic interest, identify a global issue, and complete the various steps of a thorough multivariate data analysis. My group sought to look at the incidence of measles and rubella globally, as well as child vaccination rates, average vaccination sentiment, average life expectancy, the number of doctors per thousand people, and the healthcare coverage index of each country in our dataset. Unfortunately, joining all of these datasets limited the number of countries in our final dataset, as each new dataset was missing data for different countries. This extremely limited the scope of our data. Not only that but joining so many different datasets meant each had different names/formatting for country names, requiring a ton of cleaning. For the future, I learned that it is imperative to limit the number of datasets used if possible and to try and locate more comprehensive data sources. I did also develop my skills in data wrangling, which has been incredibly beneficial. My other contributions included the formatting of the file, the "Visualize and Summarize the Covariability Between Each Pair of Dimensions" section of EDA, the "Loading Matricies" subsection of EFA, and the "Identify and Discuss Significant Predictors of These Variables section of SEM." </p>
+
+<br>
+
+<h2> Poverty in Minnesota by Disability: A Multiple Logistic Regression Analysis </h2>
+<h3> DASC 320: Applied Regression Analysis </h3>
+<p class="keywords"> Keywords: Multiple Logistic Regression, Poverty, Disability </p>
+<iframe src="/projects/STAT_320-Final_Write_Up.pdf" class="frame"></iframe>
+<h3> Description </h3>
+<p class="paragraph"> A multiple logistic regression analysis aimed at determining significant disability-type predictors of Supplimental Poverty Measure (SPM) status for individuals in Minnesota performed with partner Elizabeth Robinette. Performed in Minitab, the analysis results suggested cognitive disability and ambulatory disability are strongly associated with poverty in Minnesota. My contribution entailed the data acquisition, data wrangling, and writing of the Introduction, Methods, Proportion and Odds subsection, and Conlcusion sections of the report. All statisticall tests were run collaboratively. </p>
+
+<br>
+
+<h2> Minnesota Police Departments Data Analysis: 
+Implicit Bias Training </h2>
+<h3> STAT 460: Statistics and Data Science Practicum </h3>
+<p class="keywords"> Keywords: Police, Implicit Bias, Demographic </p>
+<iframe src="/projects/Final_Report_Draft_v2.pdf" class="frame"></iframe>
+<h3> Description </h3>
+<p class="paragraph"> An initiative for change across Minnesota police departments is that of Cultural Awareness and Implicit Bias Trainings, a change that Associate Professor, Dr. Tanya Gladney of the University of St. Thomas Data Analytics and Justice & Society Studies Departments has helped to facilitate. Dr. Gladney collaborated with myself and other students to assess data collected from pre and post Cultural Awareness and Implicit Bias Training survey data to answer the research question, "What do the data reveal about officers’ perceptions of cultural awareness and implicit bias training across demographic characteristics such as age, gender, race, years of service, and other emerging themes that may be suitable for publication?". I worked on the analysis of NA responses, and the Limitations and Conclusions section of the report. </p>
+
+<br>  
+
+<h2> Data Communication: Fatal Vehicular Accidents in the United States (2023) </h2>
+<h3> DASC 336: Data Communication and Visualization </h3>
+<p class="keywords"> Keywords: SOAR, Vehicular Accidents, Descriptive, Data Journalism </p>
+<iframe src="/projects/DASC336_Final.html" class="frame"></iframe>
+<h3> Description </h3>
+<p class="paragraph"> Using the SOAR Framework: The final project for DASC 336, Data Communication and Visualizaton, the class was prompted to do "some data analysis and produce a piece of 'data communication'" that needed to include some data visualization and written content about the data. I wanted to make a gradient choropleth visualization based on question: Which states have the highest proportion of vehicle-related fatalities for licensed drivers? Prior to this class, I had not made a choropleth visualization and wasn't at all familiar with the libraries required to make one in R aside from what we had seen a bit of in class. I researched different methods for accomplishing my goal and troubleshooted until I finally got the result I wanted. The final product was a descriptive analysis conducted on the number of Fatal Vehicular Accidents in the United States by state using data from the 2023 Fatality Analysis Reporting System (FARS), with a subsequent article inspired by data journalism. </p>
+
+<!-- Footer -->
+<footer>
+<a href="https://www.linkedin.com/in/caitlin-sk-marsh/">
+<img src="images/linkedin.png" alt="Kitty Marsh's Linkedin" class="socials">
+</a>
+</footer>
