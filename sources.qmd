@@ -2,10 +2,7 @@
 title: "Site Sources"
 format: html
 ---
-
-Description
-
-
+<hr>
 
 ## Quarto, HTML, CSS Resources
 <ul>
@@ -23,6 +20,10 @@ Description
 
 ## Assets
 <ul>
+<li>
+Tan Mignon Font:
+<a href="https://8font.com/tan-mignon-font/#google_vignette" title="Go to 8Font" class="link">Novia Jonatan</a>  
+</li>
 <li> 
 Linkedin Icon:
 <a href="https://www.flaticon.com/free-icons/linkedin" title="Go to Flaticon" class="link">@riajulislam on Flaticon</a>
