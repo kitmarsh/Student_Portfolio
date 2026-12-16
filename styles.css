@@ -7,7 +7,7 @@
   font-display: swap;
 }
 
-body, h3 {
+body{
   font-family: "Inter", sans-serif;
   padding: 0;
   font-weight: 400;
@@ -22,27 +22,57 @@ h1 {
 h2 {
   font-family: "Inter", sans-serif;
   font-weight: normal;
-  color: #7a4b12;
+  color: #9e4734;
   border-bottom: none;
+  margin-bottom: 5px;
   margin: 0;
+}
+
+h3 {
+  font-family: "Inter", sans-serif;
+  padding: 0;
+  font-weight: 400;
+  border-bottom: none;
+  margin-top: 5px;
+  font-size: 1.2em;
+  font-style: italic;
+  color: #000;
 }
 
 p {
   overflow-wrap: break-word;
 }
 
-.link {
-  color: #000000;
+.paragraph {
+    text-indent: 2em;
+    font-size: 1em;
+  }
   
+.keywords {
+    color:#000;
+    font-size: 0.8em;
+  }
+  
+.link {
+  color: #9e4734;
+  text-decoration: none;
 }
 
+.anchorjs-link {
+  color: #78201a !important;
+}
+
+.about-me {
+  display: flow-root;
+  text-indent: 2em;
+}
 /* Images */
 .image-left {
   float: left;
-  width: 25%;
+  width: 230px;
   height: auto;
-  margin-right: 5vw;
-  margin-bottom: 5vw;
+  margin-right: 20px;
+  margin-bottom: 10px;
   margin-top: 30px;
 }
 
@@ -52,6 +82,14 @@ p {
   margin-right: auto;
   width: 20px;
   height: auto;
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  height: 50vw;
+  border: 4px solid #000;
+  box-sizing: border-box;
 }
 
 /* Navbar and Footer*/
@@ -119,7 +157,7 @@ footer {
 
 .cr-quote__title {
   margin: 0 0 18px;
-  color: #7a4b12;
+  color: #78201a;
   font-size: .95rem;
   font-weight: 600;
 }
@@ -143,18 +181,24 @@ footer {
 .cr-quote__text p {
   margin: 0;
   font: 500 clamp(1.15rem, 4.4cqi, 1.55rem)/1.4 "Inter", sans-serif;
+  color: #baac9a;
+}
+.cr-quote .cr-quote__text {
+  margin: 0;
+  padding: 10px;
+  border-left-color: #baac9a;
 }
 .cr-quote__who {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 20px 0 0;
-  color: #5c4a36;
+  color: #9e4734;
   font-size: .9rem;
 }
 .cr-quote__who strong {
   display: block;
-  color: #2a1f14;
+  color: #78201a;
 }
 .cr-quote__avatar {
   display: grid;
@@ -163,7 +207,7 @@ footer {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #7a4b12;
+  background: #78201a;
   color: #fff;
   font-size: .85rem;
   font-weight: 700;
@@ -179,7 +223,7 @@ footer {
 }
 .cr-quote__count {
   margin: 0;
-  color: #5c4a36;
+  color: #baac9a;
   font-size: .88rem;
   font-variant-numeric: tabular-nums;
 }
@@ -195,20 +239,21 @@ footer {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: #2a1f14;
+  background: #e4d9c8;
   color: #fff;
   cursor: pointer;
   transition: background-color .2s;
 }
 .cr-quote__btn:hover {
-  background: #7a4b12;
+  background: #606528;
+  color: #fff;
 }
 .cr-quote__btn[aria-disabled="true"] {
   background: #e4d9c8;
-  color: #6f5d48;
+  color: #baac9a;
   cursor: default;
 }
 .cr-quote__btn:focus-visible {
-  outline: 3px solid #b45309;
+  outline: 3px solid #9e4734;
   outline-offset: 3px;
 }
