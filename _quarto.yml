@@ -2,6 +2,7 @@ project:
   type: website
 
 website:
+  favicon: "images/K.png"
   navbar:
     background: white
     foreground: black

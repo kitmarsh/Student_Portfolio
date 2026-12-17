@@ -1,4 +1,5 @@
 ---
+pagetitle: "Kitty Marsh"
 format:
   html:
     sidebar: false
