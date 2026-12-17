@@ -9,10 +9,9 @@ website:
     toggle-position: right
     right:
       - href: index.qmd
-        text: Home
-      - aboutme.qmd
-      - portfolio.qmd
-      - sources.qmd
+        text: "About Me, Skills, and Resume"
+      - href: portfolio.qmd
+      - href: sources.qmd
 
   search:
     location: navbar
