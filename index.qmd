@@ -15,13 +15,13 @@ format:
   
     
 <li class="cr-quote__slide">
-<blockquote class="cr-quote__text"><p><a href="portfolio.html" class="link">Office of Sustainability Intiatives: A Day in the Life Game </a></p></blockquote>
+<blockquote class="cr-quote__text"><p><a href="portfolio.html" class="link">Office of Sustainability Initiatives: A Day in the Life Game </a></p></blockquote>
 <p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">CS</span><span>CISC 480: Computer Science Capstone</span></p>
 </li>
 
 <li class="cr-quote__slide">
 <blockquote class="cr-quote__text"><p><a href="portfolio.html" class="link">Examining Predictors of Life Expectancy, Measles and Rubella Prevalence Globally</a></p></blockquote>
-<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">DS</span><span>DASC 360: Multivariate Statistics</span></p>
+<p class="cr-quote__who"><span class="cr-quote__avatar" aria-hidden="true">DS</span><span>DASC 360: Multivariate Statistics and Data Analysis</span></p>
 </li>
     
 <li class="cr-quote__slide">
@@ -42,10 +42,10 @@ Implicit Bias Training</a></p></blockquote>
 </ul>
   
 <div class="cr-quote__bar">
-<p class="cr-quote__count" aria-live="polite">Review 1 of 5</p>
+<p class="cr-quote__count" aria-live="polite">Project 1 of 5</p>
 <div class="cr-quote__nav">
-<button class="cr-quote__btn" type="button" data-dir="-1" aria-label="Previous review"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<button class="cr-quote__btn" type="button" data-dir="1" aria-label="Next review"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="cr-quote__btn" type="button" data-dir="-1" aria-label="Previous Project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="cr-quote__btn" type="button" data-dir="1" aria-label="Next Project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 </div>
 </section>
@@ -70,7 +70,7 @@ document.querySelectorAll('.cr-quote').forEach(function (root) {
   var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {
-        count.textContent = 'Review ' + (slides.indexOf(entry.target) + 1) + ' of ' + slides.length;
+        count.textContent = 'Project ' + (slides.indexOf(entry.target) + 1) + ' of ' + slides.length;
       }
     });
   }, { root: track, threshold: 0.6 });
@@ -88,11 +88,11 @@ document.querySelectorAll('.cr-quote').forEach(function (root) {
 <h1> Kitty Marsh </h1>
 <h2> Personal Overview </h2>
 <div class="about-me">
-<p class="paragraph"> Hello! I'm Kitty Marsh, a soon-to-be graduate from the University of St. Thomas with a double major in Computer Science and Data Science. Bringing my academics to the professional world, I currently work at Metro Transit as a Data Scientist Intern where I develop data pipelines, communicate transit-performance analyses and findings, and collaborate with professionals inside and outside of my team to help senior leadership with operational, data-driven decisions.
+<p class="paragraph"> Hello! I'm Kitty Marsh, a soon-to-be graduate of the University of St. Thomas with a double major in Computer Science and Data Science. Bringing my academics to the professional world, I currently work at Metro Transit as a Data Scientist Intern, where I develop data pipelines, communicate transit-performance analyses and findings, and collaborate with professionals inside and outside of my team to help senior leadership make operational, data-driven decisions.
 </p>
 </div>
 <p class="paragraph">
-While dealing with data on the daily may be my professional passion, I tend to invest my personal time into learning various styles of social dance via local communities, such as line dancing and swing dancing. Engaging in fast-paced, hands-on learning--and learning through mistakes--is one of my favorite parts of social dancing. Practicing quick recovery and problem-solving in dance actually helps when I need to pivot (no pun intended) at work after encountering any of the many issues that come alongside programming with cloud-based datasets. That being said, if you need any suggestions for social dance events or someone to wrangle large datasets, feel free to reach out on my <a href="https://www.linkedin.com/in/caitlin-sk-marsh/" title="Go to Kitty's LinkedIn" class="link">LinkedIn.</a>
+While dealing with data on the daily may be my professional passion, I tend to invest my personal time into learning various styles of social dance via local communities, such as line dancing and swing dancing. Engaging in fast-paced, hands-on learning--and learning through mistakes--is one of my favorite parts of social dancing. Practicing quick recovery and problem-solving in dance actually helps when I need to pivot (no pun intended) at work after encountering any of the many issues that come alongside programming with cloud-based datasets. That being said, if you need any suggestions for social dance events or someone to wrangle large datasets, feel free to reach out on my <a href="https://www.linkedin.com/in/caitlin-sk-marsh/" title="Go to Kitty's LinkedIn" class="link">LinkedIn</a>.
 </p>
 
 <br>
@@ -100,7 +100,7 @@ While dealing with data on the daily may be my professional passion, I tend to i
 <h2> Skills </h2>
 <p>
 <h3> Technical: </h3> 
-Databricks, R (tidyverse, data.table, RShiny, Azure, prophet), PowerBI, SQL, DBeaver, GitHub, Git, Java, Python, Microsoft 365 Applications, JMP Statistical Software, Minitab, Data Evaluation and Visualization
+Databricks, R (tidyverse, data.table, Shiny, Azure, prophet), Power BI, SQL, DBeaver, GitHub, Git, Java, Python, Microsoft 365 Applications, JMP Statistical Software, Minitab, Data Evaluation and Visualization
 </p>
 
 <p>
@@ -114,6 +114,6 @@ Databricks, R (tidyverse, data.table, RShiny, Azure, prophet), PowerBI, SQL, DBe
 <!-- Footer -->
 <footer>
 <a href="https://www.linkedin.com/in/caitlin-sk-marsh/">
-<img src="images/linkedin.png" alt="Kitty Marsh's Linkedin" class="socials">
+<img src="images/linkedin.png" alt="Kitty Marsh's LinkedIn" class="socials">
 </a>
 </footer>
